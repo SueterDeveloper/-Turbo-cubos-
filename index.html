@@ -1,0 +1,25 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Gran Premio Loco</title>
+<meta name="claude:search" content="Juego de carreras 3D en el que manejas a un personaje de bloques en kart contra cuatro rivales, esquivando piedras, aceite y pelotas gigantes. Se elige el color del kart. Pista ancha con barandas de cuerda, ambiente pirata de isla y arco de meta, tres vueltas, con teclado o botones táctiles.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="css/estilos.css"><link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Fredoka:wght@500;700&display=swap" rel="stylesheet"></head><body>
+<div id="gl"></div><div class="h" id="pos"></div><canvas id="map" width="260" height="260"></canvas><div class="h" id="big"></div>
+<button class="t" data-k="ArrowLeft" style="left:14px" aria-label="Izquierda">◀</button><button class="t" data-k="ArrowRight" style="left:96px" aria-label="Derecha">▶</button>
+<button class="t" data-k="ArrowDown" style="right:96px" aria-label="Frenar">▼</button><button class="t" data-k="ArrowUp" style="right:14px" aria-label="Acelerar">▲</button>
+<div class="h" id="warn" role="alert"></div>
+<div id="menu"><div><h1>Gran Premio Loco</h1><div id="msg">3 vueltas, 4 rivales y sorpresas en la pista. Flechas o WASD.</div></div><div><div id="sw" aria-label="Color del carrito"></div><div id="sr" aria-label="Color de la ropa"></div>
+<div class="row" id="online"><input id="nick" maxlength="12" placeholder="Tu nombre" aria-label="Tu nombre"><button id="crear">Crear sala</button><input id="code" maxlength="5" placeholder="Código" aria-label="Código de sala"><button id="unir">Unirme</button></div>
+<div class="row"><button id="go">Jugar</button><button id="back" hidden>Menú</button></div></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="assets/modelos/personaje.js"></script>
+<script src="assets/modelos/pelota.js"></script>
+<script src="assets/modelos/trampolin.js"></script>
+<script src="assets/modelos/pirata.js"></script>
+<script src="js/motor.js"></script>
+<script src="js/pista.js"></script>
+<script src="js/karts.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/obstaculos.js"></script>
+<script src="js/juego.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/online.js"></script>
+</body></html>
