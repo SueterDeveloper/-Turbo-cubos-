@@ -50,3 +50,8 @@ body.tactil.corriendo .t{display:block}
 body.corriendo #full{bottom:auto;top:64px}
 #girar{display:none;position:fixed;inset:0;z-index:20;background:#1d3b4eee;color:#f4e6c1;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:20px;padding:24px}
 @media(orientation:portrait){body.tactil #girar{display:flex}}
+
+#pista{font:700 16px Fredoka,system-ui,sans-serif;border:0;border-radius:12px;background:#f4e6c1;color:#3d2414;padding:8px}
+
+/* sin avisos durante la carrera */
+#warn{display:none!important}

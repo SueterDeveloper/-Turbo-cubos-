@@ -8,12 +8,13 @@
 <div class="h" id="warn" role="alert"></div>
 <div id="menu"><div><h1>Gran Premio Loco</h1><div id="msg">3 vueltas, 4 rivales y sorpresas en la pista. Flechas o WASD.</div></div><div><div id="sw" aria-label="Color del carrito"></div><div id="sr" aria-label="Color de la ropa"></div>
 <div class="row" id="online"><input id="nick" maxlength="12" placeholder="Tu nombre" aria-label="Tu nombre"><button id="crear">Crear sala</button><input id="code" maxlength="5" placeholder="Código" aria-label="Código de sala"><button id="unir">Unirme</button></div>
-<div class="row"><button id="go">Jugar</button><button id="back" hidden>Menú</button></div></div></div>
+<div class="row"><select id="pista" aria-label="Pista" hidden><option value="">🎲 Pista aleatoria</option><option value="0">🏴‍☠️ Isla pirata</option><option value="1">🌲 Bosque</option><option value="2">🌵 Desierto</option></select><button id="go">Jugar</button><button id="back" hidden>Menú</button></div></div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="assets/modelos/personaje.js"></script>
 <script src="assets/modelos/pelota.js"></script>
 <script src="assets/modelos/trampolin.js"></script>
 <script src="assets/modelos/pirata.js"></script>
+<script src="assets/modelos/cactus.js"></script>
 <script src="js/motor.js"></script>
 <script src="js/pista.js"></script>
 <script src="js/karts.js"></script>
